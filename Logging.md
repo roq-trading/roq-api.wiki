@@ -32,13 +32,13 @@ The convention is to log relevant information _**until**_ a latency sensitive pr
 These log messages are kept to a minimum for any latency sensitive code.
 
 ### LOG(1) [v>=1]
-This log level...
+This log level is used for important messages, e.g. CreateOrder and OrderUpdate.
 
 ### LOG(2) [v>=2]
-This log level...
+This log level is used for non-important messages.
 
 ### LOG(3) [v>=3]
-This log level is used to log voluminous data, e.g. market data.
+This log level is used to log frequent and non-important messages, e.g. market data.
 
 ### LOG(4) [v>=4]
-This log level is used for debugging, only.
+This log level is used for low level debugging, e.g. heartbeat.
