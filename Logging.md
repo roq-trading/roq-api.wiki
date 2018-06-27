@@ -16,7 +16,7 @@ All other threads will only incur a fixed cost to format the log message as well
 
 ## Conventions
 
-### Fatal / Critical [v>=0]
+### Critical [v>=0]
 
 These log messages are indicative of violated assumptions.
 The default action is abort the running program (thereby creating a core dump).
