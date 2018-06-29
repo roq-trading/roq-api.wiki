@@ -4,15 +4,15 @@ This document outlines logging conventions.
 
 ## Environment Variables
 
-Defining `ROQ_log_dir=<path>` instructs the logger to redirect to a file located in the `path` directory.
+Defining `ROQ_log_dir=<path>` instructs the logger to redirect to a file located in the `<path>` directory.
 Default is to send logs to the terminal.
 
 Defining `ROQ_v=<n>` instructs the logger to set the verbosity level. Default is to report level 0, only. Setting `ROQ_v=1` will report level 0 and 1, etc.
 
-## Latency
+## Performance and Latency
 
 When the log target is a file, a distinct thread is created to manage all interactions with the file system.
-All other threads will only incur a fixed cost to format the log message as well as the cost to acquire a lock on the logger thread to push the log message.
+All other threads will only incur a fixed cost to format the log message as well as the cost to acquire a lock on the logger thread to enqueue the log message.
 
 ## Conventions
 
