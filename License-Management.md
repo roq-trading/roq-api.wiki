@@ -60,7 +60,6 @@ The new license file will contain parameters for both "A1" and "A3".
 For ease of deployment, you may use the same license file for production as well as for development (UAT).
 
 You now add accounts "A4" and "A5" to the development configuration.
-The license file contains a parameter for the maximum number of accounts.
-Your license agreement only allows you to start 2 accounts per gateway.
-Because you have exceeded the limit (using 3 accounts named "A3", "A4" and "A5") you're now in violation of the license agreement.
+You now exceed the limit of 2 accounts.
+(The same gateway is now configured to use accounts "A3", "A4" and "A5", so 3).
 The gateway will therefore not start up.
