@@ -22,7 +22,7 @@ A gateway configuration allows (and expects) you to mark exactly one account as 
 If you want to start a new gateway, you must acquire a license file (also) containing the master account for the new gateway.
 (Please consult your license agreement with respect to the maximum number of allowed gateways).
 
-A license file contains all the master accounts you have current locked for licensing.
+A license file contains all the master accounts you have currently locked for licensing.
 (It is an append-only file).
 
 You may reset the list when a new license period begins.
