@@ -28,6 +28,20 @@ It is an append-only file.
 
 You may reset the list when a new license period begins.
 
+
+## Parameters
+
+The license file also contains various limits allowed for operating the gateway.
+
+For example,
+
+* Number of exchanges
+* Number of accounts
+
+Typically you will be allowed 1 exchange and 10 accounts to be accessed from a single gateway.
+
+The gateway will not start up if you exceed these limits.
+
 ## Examples
 
 You have acquired a license file for an account named "A1".
@@ -42,3 +56,9 @@ Then you open a development (UAT) account named "A3".
 In order to use this account, you will have to acquire a new license file.
 The new license file will contain parameters for both "A1" and "A3".
 For ease of deployment, you may use the same license file for production as well as UAT.
+
+You now add accounts "A4" and "A5" to the development configuration.
+The license file contains a parameter for the maximum number of accounts.
+Your license agreement only allows you to start two accounts per gateway.
+Because you have exceeded the limit (using accounts "A3", "A4" and "A5") you're now in violation of the license agreement.
+The gateway will therefore not start up.
