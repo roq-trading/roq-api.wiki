@@ -57,7 +57,7 @@ Let's assume it's 2.
 Then you open a development (UAT) account named "A3".
 In order to use this account, you will have to acquire a new license file.
 The new license file will contain parameters for both "A1" and "A3".
-For ease of deployment, you may use the same license file for production as well as UAT.
+For ease of deployment, you may use the same license file for production as well as for development (UAT).
 
 You now add accounts "A4" and "A5" to the development configuration.
 The license file contains a parameter for the maximum number of accounts.
