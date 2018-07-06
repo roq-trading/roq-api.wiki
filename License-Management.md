@@ -27,6 +27,7 @@ A license file contains all the master accounts you have currently locked for li
 
 You may reset the list when a new license period begins.
 
+**Important!** _The gateway will not start up if the configured master account can not be found in the license file_.
 
 ## Parameters
 
