@@ -6,7 +6,7 @@ The license file is used to validate gateway configuration parameters.
 
 The license file is valid for a set duration, e.g. 3 months.
 
-Warnings will be issued to the log file during the past 2 weeks.
+Warnings will be issued to the log file during the last 2 weeks.
 The format is
 
 `*** LICENSE FILE WILL EXPIRE IN 4 DAY(S) ***`
