@@ -11,8 +11,7 @@ The format is
 
 `*** LICENSE FILE WILL EXPIRE IN 4 DAY(S) ***`
 
-After the expiry date you should expect the gateway to abort during license file validation.
-(A grace period of a few days is given after the expiry date).
+**Important!** _The gateway will not start up if you pass the expiry date_.
 
 ## Master Account
 
