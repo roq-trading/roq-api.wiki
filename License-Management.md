@@ -40,7 +40,7 @@ For example,
 
 Typically you will be allowed 1 exchange and 10 accounts to be accessed from a single gateway.
 
-The gateway will not start up if you exceed these limits.
+**Important!** _The gateway will not start up if you exceed these limits_.
 
 ## Examples
 
