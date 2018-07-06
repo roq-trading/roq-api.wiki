@@ -7,3 +7,4 @@ Please follow the links to relevant sections
 * [Deployment](https://github.com/roq-trading/roq-api/wiki/Deployment)
 * [Logging](https://github.com/roq-trading/roq-api/wiki/Logging)
 * [Monitoring](https://github.com/roq-trading/roq-api/wiki/Monitoring)
+* [License Management](https://github.com/roq-trading/roq-api/wiki/License-Management)
