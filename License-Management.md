@@ -18,7 +18,7 @@ After the expiry date you should expect the gateway to abort during license file
 
 A gateway configuration allows (and expects) you to mark exactly one account as the master account.
 
-This account is special in the sense that you will not be able to un-license the account during the life-time of the license file.
+**Important!** _A master account is special in the sense that you will not be able to un-license the account during the life-time of the license file_.
 
 If you want to start a new gateway, you must acquire a license file (also) containing the master account for the new gateway.
 (Please consult your license agreement with respect to the maximum number of allowed gateways).
