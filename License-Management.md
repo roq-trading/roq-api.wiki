@@ -16,7 +16,7 @@ After the expiry date you should expect the gateway to abort during license file
 
 ## Master Account
 
-Gateway configurations allows (and expects) you to mark exactly one account as the master account.
+A gateway configuration allows (and expects) you to mark exactly one account as the master account.
 
 This account is special in the sense that you will not be able to un-license the account during the life-time of the license file.
 
