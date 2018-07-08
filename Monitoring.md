@@ -1,22 +1,31 @@
 # Monitoring
 
+The operation of gateways can be monitored in different ways.
+
 ## Log files
 
-Log file monitoring is possible since state changes, warnings and critical errors always will be reported.
+Gateways are focused on low latency operation.
+This means that with the default log level (`ROQ_v=0`) gateways will log normally only until a latency sensitive execution path is taken.
+Once the critical path is executing, you shouldn't expect to see any log messages at all.
+(Only state changes and exceptional events will be logged).
 
-However, correct operation can not be guaranteed by simply monitoring log file updates.
-Particularly if using log level 0 (the default).
+More verbose log levels (e.g. `ROQ_v=1`) will allow you to monitor the internals operation of the gateways.
+But it comes at the cost of latency.
 
-_The recommendation is to use Prometheus for monitoring_.
 
 ## Prometheus
 
-Gateways have built-in support for the Prometheus [exposition format](https://prometheus.io/docs/instrumenting/exposition_formats/).
+Prometheus is a solution for capturing application metrics as time series.
+Expressions can then be built to derive information from metrics.
+In particular, dashboards can be built and alerts can be generated.
 
-Prometheus must be configured to poll for gateway metrics.
+All Roq gateways have built-in support for the Prometheus using the [exposition format](https://prometheus.io/docs/instrumenting/exposition_formats/).
 
-## Alternative monitoring solutions?
+The exposed metrics are primarily focused on
+* Latency
+* Correct operation
 
-Since the gateways don't attempt to connect directly to Prometheus, it's possible to bridge the format into that of any other vendor solution.
+Note! Prometheus must be configured to poll for gateway metrics.
 
-One can always query the gateway directly for metrics since it's using standard HTTP, e.g. `curl http://localhost:12345/metrics`.
+You can always query the gateway directly since metrics are exposed using standard HTTP.
+For example, try `curl http://localhost:12345/metrics`.
