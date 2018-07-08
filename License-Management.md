@@ -52,11 +52,11 @@ This will allow you to start a gateway having the "A1" account configured as the
 (In fact, you can start any number of gateways, but the broker will only allow one instance to connect).
 
 Later you open a new account, "A2" and you want to trade that as well.
-All you have to do is to add this account to your configuration.
-There is no need to acquire a new license file.
-However, you now use 2 accounts from this gateway.
+All you have to do is to add this account to your gateway configuration.
+_For this scenario, there is no need to acquire a new license file_.
+However, you now use 2 accounts when running the gateway.
 This number is validated against the allowed limit.
-Let's assume it's 2.
+Let's assume it's 2 (i.e. you're withing the limit).
 
 Then you open a development (UAT) account named "A3".
 In order to use this account, you will have to acquire a new license file.
@@ -64,6 +64,6 @@ The new license file will contain parameters for both "A1" and "A3".
 For ease of deployment, you may use the same license file for production as well as for development (UAT).
 
 You now add accounts "A4" and "A5" to the development configuration.
-You now exceed the limit of 2 accounts.
-(The same gateway is now configured to use accounts "A3", "A4" and "A5", so 3).
+This configuration will exceed the limit of 2 accounts.
+(The same gateway is now configured to use accounts "A3", "A4" and "A5". That's 3 accounts).
 The gateway will therefore not start up.
