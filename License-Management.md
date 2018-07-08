@@ -2,6 +2,9 @@
 
 The license file is used to validate gateway configuration parameters.
 
+**Important!** _The file contains a signature which guarantees its validity._
+_If you change anything (even you revert a change), you will likely render the file useless_.
+
 ## Expiry
 
 The license file is valid for a set duration, e.g. 3 months.
