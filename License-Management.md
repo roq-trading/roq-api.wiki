@@ -7,10 +7,10 @@ _If you change anything (even if you revert a previous change), you will likely 
 
 ## Expiry
 
-The license file is valid for a set duration, e.g. 3 months.
+The license file is valid for an agreed period, e.g. 3 months.
 
 Warnings will be issued to the log file during the last 2 weeks.
-The format is
+The format of the warning is
 
 `*** LICENSE FILE WILL EXPIRE IN 4 DAY(S) ***`
 
