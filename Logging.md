@@ -5,14 +5,22 @@ This document outlines logging conventions.
 ## Environment Variables
 
 Defining `ROQ_log_dir=<path>` instructs the logger to redirect to a file located in the `<path>` directory.
-Default is to send logs to the terminal.
+If nothing is specified, the default is to send logs to the terminal (`stdout`/`stderr`).
 
-Defining `ROQ_v=<n>` instructs the logger to set the verbosity level. Default is to report level 0, only. Setting `ROQ_v=1` will report level 0 and 1, etc.
+Defining `ROQ_v=<n>` instructs the logger to set the verbosity level.
+If nothing is specified, the default is to report level 0 (only).
+Setting `ROQ_v=1` will report level 0 and 1, etc.
 
 ## Performance and Latency
 
 When the log target is a file, a distinct thread is created to manage all interactions with the file system.
 All other threads will only incur a fixed cost to format the log message as well as the cost to acquire a lock on the logger thread to enqueue the log message.
+
+All logging is synchronous when the log target is the terminal.
+This is particularly bad (from a performance and latency point of view) because you expose critical paths of the executing code directly to external factors.
+Synchronous logging is only useful for debugging.
+
+**Important!** _Do not simply redirect `stdout`/`stderr` since your latency profile will be (significantly) impacted. Do use the `ROQ_log_dir` environment to enable asynchronous logging for production deployments_.
 
 ## Conventions
 
